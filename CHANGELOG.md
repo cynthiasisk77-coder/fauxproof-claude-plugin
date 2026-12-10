@@ -1,12 +1,18 @@
 # Changelog
 
+## 1.5.7 — 2026-12-10
+
+- Removed the separate connection skill and the security note; security reports go to FauxProof support.
+- Removed setup steps, commands and file names from the README and skill text.
+- Removed the schema address and author email from the manifest.
+
 ## 1.5.6 — 2026-11-21
 
 - Declared documentation, support, and terms-of-service URLs in the plugin manifest for the directory listing.
 
 ## 1.5.5 — 2026-11-21
 
-- Replaced the clone-and-run "Test from source" steps in the README with install steps through the Claude plugin directory.
+- Replaced the "Test from source" steps in the README with directory steps.
 
 ## 1.5.4 — 2026-11-20
 
@@ -27,7 +33,7 @@
 
 - Taught Claude to open FauxProof's real device picker for pictures attached in chat, with no public URL request.
 - Added explicit saved-picture retrieval through `list_project_files` and `open_project_file`.
-- Clarified that retrieval returns the exact stored image and exact-file download rather than a text description.
+- Clarified that retrieval returns the exact stored image rather than a text description.
 - Added picture, screenshot, graph, upload, and retrieval phrases to the FauxProof skill trigger.
 
 ## 1.5.0 — 2026-08-24
@@ -42,9 +48,9 @@
 
 - Added the first Claude Code plugin wrapper for the FauxProof 1.4.4 service.
 - Added remote MCP configuration with OAuth scope `lockbox:access`.
-- Added a reusable public OAuth client and fixed loopback callback for Claude Code, avoiding a new Auth0 application registration for every fresh installation.
+- Added a reusable public OAuth client and fixed loopback callback for Claude Code, avoiding a new Auth0 application registration for every new user.
 - Added a dedicated strict-OAuth Claude route that reuses the existing FauxProof application core, Auth0 tenant, and private storage.
 - Added host-neutral workflow instructions with a text fallback when a visual review surface is unavailable.
-- Added explicit setup, consent, conflict, secret-handling, and restore safeguards.
+- Added explicit consent, conflict, secret-handling, and restore safeguards.
 - Limited capability wording to currently supported text-based material: writing, plans, prompts, instructions, and code.
 - Licensed this public Claude Code plugin wrapper under Apache License 2.0; the private FauxProof backend and hosted service are not included.
